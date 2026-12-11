@@ -199,15 +199,16 @@ header{
   display:flex;
   align-items:center;
   gap:13px;
+  flex:none;
 }
 .mark > svg{
-  width:34px;
-  height:34px;
+  width:auto;
+  height:30px;
   flex:none;
 }
 .wordmark{
   display:block;
-  height:24px;
+  height:17px;
   width:auto;
   flex:none;
 }
@@ -872,8 +873,8 @@ article.legal h1{max-width:26ch;}
 
 @media (max-width: 560px){
   .mark{gap:10px;}
-  .mark > svg{width:28px;height:28px;}
-  .wordmark{height:16px;}
+  .mark > svg{width:auto;height:24px;}
+  .wordmark{height:13px;}
   .opening-band{
     aspect-ratio:16/9;
     object-position:60% 0%;
@@ -888,8 +889,10 @@ article.legal h1{max-width:26ch;}
   .proof li + li{padding-left:0;border-left:none;}
   .foot{flex-direction:column;align-items:flex-start;gap:12px;}
 }
-@media (max-width: 380px){
-  .wordmark{height:14px;}
+@media (max-width: 400px){
+  .mark > svg{height:20px;}
+  .wordmark{height:11px;}
+  .act{padding:9px 12px;font-size:0.82rem;}
 }
 
 @media (prefers-reduced-motion: reduce){
