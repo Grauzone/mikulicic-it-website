@@ -120,7 +120,7 @@
   --petrol:#0F4C54;
   --mist:#CFE3E3;
   --mist-soft:#EAF2F2;
-  --sun:#FFC02E;
+  --sun:#FF6B57;
   --slate:#5A6B70;
   --line:#E4E5DE;
   --hair:rgba(15,76,84,0.16);
@@ -234,14 +234,14 @@ header{
 .bar-nav a:hover{color:var(--petrol);border-bottom-color:var(--sun);}
 .act{
   background:var(--sun);
-  color:#3A2B05;
+  color:#3B0E06;
   font-weight:600;
   font-size:0.94rem;
   padding:11px 22px;
   border-radius:999px;
   white-space:nowrap;
 }
-.act:hover{background:#FFD05A;}
+.act:hover{background:#FF8573;}
 
 .menu{display:none;}
 .menu > summary{
@@ -722,14 +722,14 @@ a:focus-visible, summary:focus-visible{
   padding:14px 20px 13px;
   border-radius:18px;
   background:var(--sun);
-  color:#3A2B05;
+  color:#3B0E06;
   line-height:1.2;
   text-align:center;
   box-shadow:0 10px 28px rgba(15,76,84,0.22);
   transform:rotate(-4deg);
   transition:transform .2s ease, background .2s ease;
 }
-.sticker:hover{background:#FFD05A;transform:rotate(0deg) translateY(-2px);}
+.sticker:hover{background:#FF8573;transform:rotate(0deg) translateY(-2px);}
 .sticker b{
   display:block;
   font-family:'Bricolage Grotesque', sans-serif;
